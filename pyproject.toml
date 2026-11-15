@@ -1,0 +1,25 @@
+[project]
+name = "multimodal-models-2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "dmitrii.guminov", email = "daguminov@edu.hse.ru" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "datasets==4.5.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.4",
+    "pandas<3.0",
+    "seaborn>=0.13.2",
+    "soundfile>=0.13",
+    "torch>=2.15.0",
+]
+
+[project.scripts]
+multimodal-models-2026 = "multimodal_models_2026:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"

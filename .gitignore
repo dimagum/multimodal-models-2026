@@ -1,0 +1,4 @@
+venv
+.venv
+hw1/data
+hw1/checkpoints
