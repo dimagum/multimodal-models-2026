@@ -2,3 +2,5 @@ venv
 .venv
 hw1/data
 hw1/checkpoints
+hw1/cache
+hw1/weights
