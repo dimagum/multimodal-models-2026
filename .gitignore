@@ -8,3 +8,4 @@ hw1/weights
 hw2/data
 hw2/cache 
 hw2/checkpoints
+hw2/val_predictions.csv
