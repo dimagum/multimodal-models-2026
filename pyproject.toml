@@ -10,6 +10,8 @@ requires-python = ">=3.12"
 dependencies = [
     "hf-libero==0.1.4",
     "imageio[ffmpeg]>=2.34,<3",
+    "iprogress>=0.4",
+    "ipykernel>=7.4.0",
     "lerobot[libero,smolvla]==0.6.1",
     "matplotlib>=3.8,<4",
     "mujoco==3.3.7",
